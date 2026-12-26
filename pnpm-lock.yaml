@@ -11,9 +11,9 @@ importers:
       '@deepseek-ai/schemastery':
         specifier: '>=3.18.1-rc.1'
         version: 3.20.1
-      '@lincenying/dsh-client-ui-settings-rules':
-        specifier: ~0.1.0-rc.16
-        version: 0.1.0-rc.16(@deepseek-ai/cordis@4.2.1)
+      '@lincy/dsh-client-ui-settings-rules':
+        specifier: ^0.1.0-rc.16
+        version: 0.1.0-rc.17(@deepseek-ai/cordis@4.2.1)
       picomatch:
         specifier: ^4.0.7
         version: 4.0.7
@@ -22,7 +22,7 @@ importers:
         version: 2.9.1
       zod:
         specifier: ^4.0.0
-        version: 4.6.6
+        version: 4.6.7
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: ~4.2.1
@@ -638,11 +638,6 @@ packages:
     resolution: {integrity: sha512-1qH3WeISXHFS8P3QI0lntHlMrlfTh1OarxlRbPNDEkSCqoyXC3apBE7MDyRKOL8HpuW48aQtff30wvEFww/4ww==}
     engines: {node: ^12.0.0 || ^14.0.0 || >=16.0.0}
 
-  '@lincenying/dsh-client-ui-settings-rules@0.1.0-rc.16':
-    resolution: {integrity: sha512-gjBRY7XVPwjiznMlu30j3VehVof9Os0CkIhyfYF4Gq/P+oj42Fct07iQ4Lff9LWKqV+svHNgN6sf83Ia7Kq4KQ==}
-    peerDependencies:
-      '@deepseek-ai/cordis': '>=4.0.1-rc.1'
-
   '@koromix/koffi-darwin-arm64@3.1.1':
     resolution: {integrity: sha512-+Dl0zQDh1Wb55AWOn9hp7K30qgkODvrvN+ZNkFOh81Q0oFX/rpJQtocgjAuYk2zFAcajSeVDumkcHMPwnKSXzA==}
     cpu: [arm64]
@@ -717,6 +712,12 @@ packages:
     resolution: {integrity: sha512-KqHPmvj6QILhNyI/To8QSihHsijeVGIYYPBOUnXEpcnH2LuLbargY4Hd6dDeTN3Z90uUUxN+1FWz1UnhVzFOiA==}
     cpu: [x64]
     os: [win32]
+
+  '@lincy/dsh-client-ui-settings-rules@0.1.0-rc.17':
+    resolution: {integrity: sha512-D3Vh5jfl/HuMxNRERjWt61JeoAA+ort8Jru1K7pfm1CoLKm/2QYL4/VnYNB8HwC15HUA5QGcecuwSXn/ts5N6w==, tarball: https://registry.npmjs.org/@lincy/dsh-client-ui-settings-rules/-/dsh-client-ui-settings-rules-0.1.0-rc.17.tgz}
+    engines: {dsh: '>=0.0.1-rc.1'}
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.1-rc.1'
 
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
@@ -939,6 +940,9 @@ packages:
 
   zod@4.6.6:
     resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
+
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
 
@@ -1460,10 +1464,6 @@ snapshots:
 
   '@eslint-community/regexpp@4.12.4': {}
 
-  '@lincenying/dsh-client-ui-settings-rules@0.1.0-rc.16(@deepseek-ai/cordis@4.2.1)':
-    dependencies:
-      '@deepseek-ai/cordis': 4.2.1(@deepseek-ai/cordis-plugin-include@1.2.1)(@deepseek-ai/cordis-plugin-loader@1.2.1)
-
   '@koromix/koffi-darwin-arm64@3.1.1':
     optional: true
 
@@ -1508,6 +1508,10 @@ snapshots:
 
   '@koromix/koffi-win32-x64@3.1.1':
     optional: true
+
+  '@lincy/dsh-client-ui-settings-rules@0.1.0-rc.17(@deepseek-ai/cordis@4.2.1)':
+    dependencies:
+      '@deepseek-ai/cordis': 4.2.1(@deepseek-ai/cordis-plugin-include@1.2.1)(@deepseek-ai/cordis-plugin-loader@1.2.1)
 
   '@sec-ant/readable-stream@0.4.1': {}
 
@@ -1729,3 +1733,5 @@ snapshots:
   yoctocolors@2.2.0: {}
 
   zod@4.6.6: {}
+
+  zod@4.6.7: {}

@@ -1,3 +1,5 @@
 allowBuilds:
   esbuild: true
   koffi: true
+minimumReleaseAgeExclude:
+  - '@lincy/dsh-client-ui-settings-rules@0.1.0-rc.17'
