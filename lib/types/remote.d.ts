@@ -1,6 +1,6 @@
 /**
  * Typert Remote gateway for project-rule CRUD and session apply.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 import type { Context } from '@deepseek-ai/cordis';
 import { TypertRemoteService } from '@deepseek-ai/dsh-typert-protocol';

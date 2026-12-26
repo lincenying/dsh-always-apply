@@ -1,6 +1,6 @@
 /**
  * Debounced filesystem watch for project-rules cache invalidation.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 /** Options for {@link RulesRootWatcher}. */
 export interface RulesRootWatchOptions {

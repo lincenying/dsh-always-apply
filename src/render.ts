@@ -1,6 +1,6 @@
 /**
  * Render project-rule prompt markup and the `rules:project` section.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 
 /**

@@ -3,7 +3,7 @@ description: "Opt-in project-rules consumer that loads Cursor-aligned .dsh/rules
 kind: "package-bundle"
 ---
 
-# @lincenying/dsh-always-apply
+# @lincy/dsh-always-apply
 
 English | [中文](README.zh.md)
 
@@ -23,7 +23,7 @@ Opt-in Cordis consumer that loads **Cursor-aligned project rules** from `.dsh/ru
 This package does **not** read skills or depend on `ctx.skills`. Mount it when you want project rules; install with:
 
 ```sh
-dsh plugin --profile web add @lincenying/dsh-always-apply
+dsh plugin --profile web add @lincy/dsh-always-apply
 ```
 
 Or insert the shipped `cordis.patch.yml` into a custom base. That patch also inserts the browser Settings「规则」panel (`@lincenying/dsh-client-ui-settings-rules`); that client package is a dependency of this host plugin so one install resolves both Loader rows.

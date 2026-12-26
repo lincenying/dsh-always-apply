@@ -1,4 +1,4 @@
-import type { RuleDetail, RuleListItem, RuleWriteInput } from '@lincenying/dsh-always-apply/types'
+import type { RuleDetail, RuleListItem, RuleWriteInput } from '@lincy/dsh-always-apply/types'
 
 declare module '@deepseek-ai/dsh-typert-protocol' {
   interface TypertRemoteNamespace$70726f6a65637452756c6573 {

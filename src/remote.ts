@@ -1,6 +1,6 @@
 /**
  * Typert Remote gateway for project-rule CRUD and session apply.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 
 import { access, mkdir, rm, writeFile } from 'node:fs/promises'

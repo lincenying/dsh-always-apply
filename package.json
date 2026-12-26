@@ -1,5 +1,5 @@
 {
-  "name": "@lincenying/dsh-always-apply",
+  "name": "@lincy/dsh-always-apply",
   "description": "Inject Cursor-aligned project rules from .dsh/rules into DeepSeek Harness sessions",
   "version": "0.1.0-rc.32",
   "publishConfig": {
@@ -61,7 +61,7 @@
   },
   "dependencies": {
     "@deepseek-ai/schemastery": ">=3.18.1-rc.1",
-    "@lincenying/dsh-client-ui-settings-rules": "^0.1.0-rc.16",
+    "@lincy/dsh-client-ui-settings-rules": "^0.1.0-rc.16",
     "picomatch": "^4.0.7",
     "yaml": "^2.9.1",
     "zod": "^4.0.0"

@@ -1,6 +1,6 @@
 /**
  * Parse and serialize Cursor-aligned `.mdc` project rules.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 import type { ParsedMdcDocument, RuleApplyType, RuleFrontmatterInput, RuleWriteDocument } from './types.ts';
 /**

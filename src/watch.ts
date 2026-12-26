@@ -1,6 +1,6 @@
 /**
  * Debounced filesystem watch for project-rules cache invalidation.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 
 import { watch, type FSWatcher } from 'node:fs'

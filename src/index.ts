@@ -2,7 +2,7 @@
  * Project rules engine: load `.dsh/rules/*.mdc` and inject Always/Specific bodies
  * into `system-prompt/assemble`.
  *
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 
 import { resolve } from 'node:path'

@@ -1,6 +1,6 @@
 /**
  * Resolve the on-disk rules directory under a workspace root.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 /** Default relative rules directory. */
 export declare const DEFAULT_RULES_DIR = ".dsh/rules";

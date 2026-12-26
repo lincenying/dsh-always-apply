@@ -3,7 +3,7 @@ description: "可选挂载的项目规则消费方，把对齐 Cursor 的 .dsh/r
 kind: "package-bundle"
 ---
 
-# @lincenying/dsh-always-apply
+# @lincy/dsh-always-apply
 
 [English](README.md) | 中文
 
@@ -24,7 +24,7 @@ kind: "package-bundle"
 本包**不**读取 skill，也**不**依赖 `ctx.skills`。需要项目规则时挂载；安装：
 
 ```sh
-dsh plugin --profile web add @lincenying/dsh-always-apply
+dsh plugin --profile web add @lincy/dsh-always-apply
 ```
 
 或将自带的 `cordis.patch.yml` 插入自定义 base。该 patch 还会插入浏览器设置「规则」面板（`@lincenying/dsh-client-ui-settings-rules`）；该 client 包是本 host 插件的依赖，一次安装即可解析两条 Loader 行。

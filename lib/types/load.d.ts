@@ -1,6 +1,6 @@
 /**
  * Load and cache project rules from a `.dsh/rules` tree.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 import type { ParsedRule } from './types.ts';
 /** Options for {@link loadRules}. */

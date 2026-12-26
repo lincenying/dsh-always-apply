@@ -1,9 +1,9 @@
-# Installable overlay / custom-base patch for `@lincenying/dsh-always-apply`.
+# Installable overlay / custom-base patch for `@lincy/dsh-always-apply`.
 # Opt-in: not mounted by default on fork `dsh-base`. Prefer:
-#   dsh plugin --profile web add @lincenying/dsh-always-apply
+#   dsh plugin --profile web add @lincy/dsh-always-apply
 - insert:
     - id: rules
-      name: '@lincenying/dsh-always-apply'
+      name: '@lincy/dsh-always-apply'
     # Browser Settings「规则」section; ships with this opt-in overlay (not web-app default).
     - id: ui-settings-rules
       name: '@lincenying/dsh-client-ui-settings-rules'

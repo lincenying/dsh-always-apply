@@ -1,7 +1,7 @@
 /**
  * Runtime shims so the rules plugin can run on the earliest DSH hosts and on
  * current releases whose session, prompt, and settings APIs have diverged.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 /** Session face covering both `events` (early DSH) and `snapshotEvents` (later DSH). */
 export interface SessionEventSource {

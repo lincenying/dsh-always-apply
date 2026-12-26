@@ -1,6 +1,6 @@
 /**
  * Resolve the on-disk rules directory under a workspace root.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 
 import { isAbsolute, resolve, sep } from 'node:path'

@@ -1,6 +1,6 @@
 /**
  * In-context path collection and Specific-Files glob matching for project rules.
- * @module @lincenying/dsh-always-apply
+ * @module @lincy/dsh-always-apply
  */
 import type { Agent } from '@deepseek-ai/dsh-agent';
 /**

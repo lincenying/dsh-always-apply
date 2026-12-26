@@ -1,6 +1,6 @@
 /**
- * Cursor-aligned project-rule types for `@lincenying/dsh-always-apply`.
- * @module @lincenying/dsh-always-apply/types
+ * Cursor-aligned project-rule types for `@lincy/dsh-always-apply`.
+ * @module @lincy/dsh-always-apply/types
  */
 
 /**
