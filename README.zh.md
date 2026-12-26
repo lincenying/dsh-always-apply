@@ -3,7 +3,7 @@ description: "可选挂载的项目规则消费方，把对齐 Cursor 的 .dsh/r
 kind: "package-bundle"
 ---
 
-# @firefly0621/dsh-always-apply
+# @lincenying/dsh-always-apply
 
 [English](README.md) | 中文
 
@@ -24,10 +24,10 @@ kind: "package-bundle"
 本包**不**读取 skill，也**不**依赖 `ctx.skills`。需要项目规则时挂载；安装：
 
 ```sh
-dsh plugin --profile web add @firefly0621/dsh-always-apply
+dsh plugin --profile web add @lincenying/dsh-always-apply
 ```
 
-或将自带的 `cordis.patch.yml` 插入自定义 base。该 patch 还会插入浏览器设置「规则」面板（`@firefly0621/dsh-client-ui-settings-rules`）；该 client 包是本 host 插件的依赖，一次安装即可解析两条 Loader 行。
+或将自带的 `cordis.patch.yml` 插入自定义 base。该 patch 还会插入浏览器设置「规则」面板（`@lincenying/dsh-client-ui-settings-rules`）；该 client 包是本 host 插件的依赖，一次安装即可解析两条 Loader 行。
 
 ## 规则文件
 
@@ -79,7 +79,7 @@ Keep rules short and actionable.
 
 ## 版本兼容性
 
-本 bundle 声明 `engines.dsh` 为 `>=0.2.0`。安装与 profile 启动时仅由该范围决定 DSH 兼容性；`@deepseek-ai/dsh-*` peerDependencies 不参与该检查。拒绝码与可选的精确版本豁免见[插件管理器兼容性参考](../../boot/plugin-manager/README.zh.md#version-compatibility-and-exemptions)。
+本 bundle 声明 `engines.dsh` 为 `>=0.0.1-rc.1`。在会执行该字段检查的宿主上，安装与 profile 启动仅由该范围决定 DSH 兼容性；`@deepseek-ai/dsh-*` peerDependencies 不参与该检查。运行时兼容层覆盖早期宿主（`session.events`、无 `getSectionOrder` 的提示词节、无 `configure` 的 Settings）以及后续 Typert 清单格式。拒绝码与可选的精确版本豁免见[插件管理器兼容性参考](../../boot/plugin-manager/README.zh.md#version-compatibility-and-exemptions)。
 
 <a id="model-experience"></a>
 ## 模型体验

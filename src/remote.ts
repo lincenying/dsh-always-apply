@@ -1,6 +1,6 @@
 /**
  * Typert Remote gateway for project-rule CRUD and session apply.
- * @module @firefly0621/dsh-always-apply
+ * @module @lincenying/dsh-always-apply
  */
 
 import { access, mkdir, rm, writeFile } from 'node:fs/promises'

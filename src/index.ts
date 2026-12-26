@@ -2,7 +2,7 @@
  * Project rules engine: load `.dsh/rules/*.mdc` and inject Always/Specific bodies
  * into `system-prompt/assemble`.
  *
- * @module @firefly0621/dsh-always-apply
+ * @module @lincenying/dsh-always-apply
  */
 
 import { resolve } from 'node:path'
@@ -16,6 +16,11 @@ import { collectInContextPaths, ruleMatchesContext } from './paths.ts'
 import { renderProjectRulesSection, utf8ByteLength } from './render.ts'
 import { DEFAULT_RULES_DIR, resolveRulesRoot } from './resolve-root.ts'
 import { ProjectRulesGateway } from './remote.ts'
+import {
+  hostSortsAssembledSections,
+  resolveRulesSectionOrder,
+  suppressGeneratedSettingsForm,
+} from './compat.ts'
 import type { Config as ConfigShape, ParsedRule } from './types.ts'
 
 export type { ParsedRule, RuleApplyType, RuleSettingsApplyType, RuleWriteDocument, RuleDetail, RuleListItem, RuleWriteInput } from './types.ts'
@@ -135,7 +140,7 @@ export function selectRulesForAssemble(
 export function apply(ctx: Context, config: ConfigShape = {}): void {
   // File-editor UI owns settings presentation; suppress the auto-generated Config form.
   ctx.inject(['settings'], (child) => {
-    child.effect(() => child.settings.configure({ auto: false }, ctx.fiber))
+    child.effect(() => suppressGeneratedSettingsForm(child.settings, ctx.fiber))
   })
   const rulesDir = config.rulesDir ?? DEFAULT_RULES_DIR
   const skipSubagent = config.skipSubagent ?? true
@@ -185,13 +190,15 @@ export function apply(ctx: Context, config: ConfigShape = {}): void {
       maxTotalBytes,
       (message) => { ctx.logger.warn(message) },
     ))
-    if (text === '') return next()
     const result = await next()
     // The waterfall concatenates sections without name dedupe, and an agent
     // preset scope may mount this plugin alongside the base composition.
     if (result.sections.some(section => section.name === SECTION_NAME)) return result
-    // Ahead of harness:identity so project rules stay first after post-waterfall sort.
-    const order = ctx.systemPrompt.getSectionOrder('HARNESS_IDENTITY') - 1
+    // Empty text withdraws a previously admitted section on hosts that persist
+    // system updates; older hosts drop empty sections at render time.
+    if (text === '' && !hostSortsAssembledSections(ctx.systemPrompt)) return result
+    // Ahead of harness identity so project rules stay first after post-waterfall sort.
+    const order = resolveRulesSectionOrder(ctx.systemPrompt)
     return {
       ...result,
       sections: [{ name: SECTION_NAME, order, text }, ...result.sections],

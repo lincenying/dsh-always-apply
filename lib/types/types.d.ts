@@ -1,6 +1,6 @@
 /**
- * Cursor-aligned project-rule types for `@firefly0621/dsh-always-apply`.
- * @module @firefly0621/dsh-always-apply/types
+ * Cursor-aligned project-rule types for `@lincenying/dsh-always-apply`.
+ * @module @lincenying/dsh-always-apply/types
  */
 /**
  * Project-rule apply mode derived from frontmatter.

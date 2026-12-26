@@ -1,11 +1,12 @@
 /**
  * In-context path collection and Specific-Files glob matching for project rules.
- * @module @firefly0621/dsh-always-apply
+ * @module @lincenying/dsh-always-apply
  */
 
 import { isAbsolute, relative, sep } from 'node:path'
 import picomatch from 'picomatch'
 import type { Agent } from '@deepseek-ai/dsh-agent'
+import { readSessionEvents } from './compat.ts'
 
 const FILE_TOUCH_TOOL_NAMES = new Set(['read', 'write', 'edit'])
 
@@ -63,14 +64,23 @@ export function filePathFromToolCall(name: string, argumentsJson: string): strin
 export function collectInContextPaths(agent: Agent): string[] {
   const toolCalls: { name: string; arguments: string }[] = []
   const userTexts: string[] = []
-  for (const event of agent.session.snapshotEvents()) {
+  for (const event of readSessionEvents<{
+    type: string
+    data: {
+      name?: string
+      arguments?: string
+      content?: readonly { type: string; text?: string }[]
+    }
+  }>(agent.session)) {
     if (event.type === 'tool/call') {
-      toolCalls.push({ name: event.data.name, arguments: event.data.arguments })
+      if (typeof event.data.name === 'string' && typeof event.data.arguments === 'string') {
+        toolCalls.push({ name: event.data.name, arguments: event.data.arguments })
+      }
       continue
     }
     if (event.type === 'user/message') {
-      for (const block of event.data.content) {
-        if (block.type === 'text') userTexts.push(block.text)
+      for (const block of event.data.content ?? []) {
+        if (block.type === 'text' && typeof block.text === 'string') userTexts.push(block.text)
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "name": "@firefly0621/dsh-always-apply",
+  "name": "@lincenying/dsh-always-apply",
   "description": "Inject Cursor-aligned project rules from .dsh/rules into DeepSeek Harness sessions",
   "version": "0.1.0-rc.32",
   "publishConfig": {
@@ -7,8 +7,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
-    "directory": "packages/skill/always-apply"
+    "url": "git+https://github.com/lincenying/dsh-always-apply.git"
   },
   "type": "module",
   "main": "lib/index.js",
@@ -50,41 +49,52 @@
   ],
   "license": "MIT",
   "engines": {
-    "dsh": ">=0.2.0"
+    "dsh": ">=0.0.1-rc.1"
   },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
   },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
   "dependencies": {
-    "@deepseek-ai/dsh-typert-protocol": "0.2.3-alpha.2",
-    "@deepseek-ai/schemastery": "~3.20.0-alpha.1",
-    "@firefly0621/dsh-client-ui-settings-rules": "~0.1.0-rc.16",
-    "picomatch": "^4.0.4",
-    "yaml": "^2.4.2"
+    "@deepseek-ai/schemastery": ">=3.18.1-rc.1",
+    "@lincenying/dsh-client-ui-settings-rules": "^0.1.0-rc.16",
+    "picomatch": "^4.0.7",
+    "yaml": "^2.9.1",
+    "zod": "^4.0.0"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.2.0-alpha.1",
-    "@deepseek-ai/dsh-agent": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-settings": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-system-prompt": "0.2.3-alpha.2"
+    "@deepseek-ai/cordis": ">=4.0.1-rc.1",
+    "@deepseek-ai/dsh-agent": ">=0.0.1-rc.1",
+    "@deepseek-ai/dsh-settings": ">=0.0.1-rc.1",
+    "@deepseek-ai/dsh-system-prompt": ">=0.0.1-rc.1",
+    "@deepseek-ai/dsh-typert-protocol": ">=0.0.1-rc.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-typert-protocol": {
+      "optional": true
+    }
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "~4.2.0-alpha.1",
-    "@deepseek-ai/cordis-plugin-include": "~1.2.0-alpha.1",
-    "@deepseek-ai/cordis-plugin-loader": "~1.2.0-alpha.1",
-    "@deepseek-ai/dsh-agent": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-agent-loop": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-agent-loop-testkit": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-app-boot": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-llm": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-loader-smoke": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-session": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-settings": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-system-prompt": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-tools": "0.2.3-alpha.2",
-    "@deepseek-ai/dsh-typert-protocol": "0.2.3-alpha.2",
-    "@types/picomatch": "^3.0.2"
+    "@deepseek-ai/cordis": "~4.2.1",
+    "@deepseek-ai/cordis-plugin-include": "~1.2.1",
+    "@deepseek-ai/cordis-plugin-loader": "~1.2.1",
+    "@deepseek-ai/dsh-agent": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-agent-loop": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-agent-loop-testkit": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-app-boot": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-llm": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-loader-smoke": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-session": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-settings": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-system-prompt": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-typert-protocol": "0.3.0-rc.5",
+    "@types/node": "^24.10.0",
+    "@types/picomatch": "^4.0.3",
+    "typescript": "^5.9.3"
   }
 }

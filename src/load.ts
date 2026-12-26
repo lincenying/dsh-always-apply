@@ -1,6 +1,6 @@
 /**
  * Load and cache project rules from a `.dsh/rules` tree.
- * @module @firefly0621/dsh-always-apply
+ * @module @lincenying/dsh-always-apply
  */
 
 import { readdir, readFile, stat } from 'node:fs/promises'

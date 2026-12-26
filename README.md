@@ -3,7 +3,7 @@ description: "Opt-in project-rules consumer that loads Cursor-aligned .dsh/rules
 kind: "package-bundle"
 ---
 
-# @firefly0621/dsh-always-apply
+# @lincenying/dsh-always-apply
 
 English | [中文](README.zh.md)
 
@@ -23,10 +23,10 @@ Opt-in Cordis consumer that loads **Cursor-aligned project rules** from `.dsh/ru
 This package does **not** read skills or depend on `ctx.skills`. Mount it when you want project rules; install with:
 
 ```sh
-dsh plugin --profile web add @firefly0621/dsh-always-apply
+dsh plugin --profile web add @lincenying/dsh-always-apply
 ```
 
-Or insert the shipped `cordis.patch.yml` into a custom base. That patch also inserts the browser Settings「规则」panel (`@firefly0621/dsh-client-ui-settings-rules`); that client package is a dependency of this host plugin so one install resolves both Loader rows.
+Or insert the shipped `cordis.patch.yml` into a custom base. That patch also inserts the browser Settings「规则」panel (`@lincenying/dsh-client-ui-settings-rules`); that client package is a dependency of this host plugin so one install resolves both Loader rows.
 
 ## Rule files
 
@@ -78,7 +78,7 @@ Also registers:
 
 ## Version compatibility
 
-This bundle declares `engines.dsh` as `>=0.2.0`. That range alone decides DSH compatibility at install and profile startup; `@deepseek-ai/dsh-*` peerDependencies are ignored for the check. See the [plugin manager's compatibility reference](../../boot/plugin-manager/README.md#version-compatibility-and-exemptions) for refusal codes and optional exact-version exemptions.
+This bundle declares `engines.dsh` as `>=0.0.1-rc.1`. That range alone decides DSH compatibility at install and profile startup on hosts that enforce the field; `@deepseek-ai/dsh-*` peerDependencies are ignored for the check. Runtime shims cover early hosts (`session.events`, prompt sections without `getSectionOrder`, Settings without `configure`) and later Typert manifest shapes. See the [plugin manager's compatibility reference](../../boot/plugin-manager/README.md#version-compatibility-and-exemptions) for refusal codes and optional exact-version exemptions.
 
 ## Model Experience
 

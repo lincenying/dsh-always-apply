@@ -1,6 +1,6 @@
 /**
  * Render project-rule prompt markup and the `rules:project` section.
- * @module @firefly0621/dsh-always-apply
+ * @module @lincenying/dsh-always-apply
  */
 /**
  * Escape text for inclusion inside XML-ish prompt markup attributes and bodies.
