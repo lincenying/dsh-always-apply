@@ -1,0 +1,1 @@
+{"version":3,"file":"typert.remote-client.d.ts","names":["delete","list","read","write"],"sources":["../src/remote.ts"],"sourcesContent":[null],"mappings":";;;;;;;;;;IAgJQA,M;IA1EAC,I;IAYAC,I;IAYAC,K;;;IAkDAH,qB;IA1EAC,mB;IAYAC,mB;IAYAC,oB","ignoreList":[]}
