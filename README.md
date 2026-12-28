@@ -26,7 +26,7 @@ This package does **not** read skills or depend on `ctx.skills`. Mount it when y
 dsh plugin --profile web add @lincy/dsh-always-apply
 ```
 
-Or insert the shipped `cordis.patch.yml` into a custom base. That patch also inserts the browser Settings「规则」panel (`@lincenying/dsh-client-ui-settings-rules`); that client package is a dependency of this host plugin so one install resolves both Loader rows.
+Or insert the shipped `cordis.patch.yml` into a custom base. That patch also inserts the browser Settings「规则」panel (`@lincy/dsh-client-ui-settings-rules`); that client package is a dependency of this host plugin so one install resolves both Loader rows.
 
 ## Rule files
 
